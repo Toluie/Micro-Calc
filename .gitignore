@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+*.pyo
+microscope.db
+uploads/
+.env
+venv/
+.venv/
+*.egg-info/
+dist/
